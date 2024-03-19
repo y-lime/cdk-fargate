@@ -1,7 +1,7 @@
 #!/usr/bin/env node
-import 'source-map-support/register';
-import * as cdk from 'aws-cdk-lib';
-import { FargateStack } from '../lib/fargate-stack';
+import * as cdk from "aws-cdk-lib";
+import "source-map-support/register";
+import { FargateStack } from "../lib/fargate-stack";
 
 const app = new cdk.App();
-new FargateStack(app, 'FargateStack', {});
+new FargateStack(app, "FargateStack", {});
